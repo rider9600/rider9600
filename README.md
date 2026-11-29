@@ -59,36 +59,6 @@
 
 # 🚀 Featured Projects
 
-## 📚 **ProbLab** - Interactive Probability & Statistics Platform
-**IIIT Hyderabad | MA 6.101 Aligned Learning Platform**
-
-Interactive learning platform for probability and statistics with data visualizations.
-
-**Tech Stack:** Next.js 14 | TailwindCSS | KaTeX | D3.js | Supabase
-
-**Key Features:**
-- 📊 Interactive probability simulations
-- 🧮 LaTeX-rendered mathematical expressions
-- 📈 Real-time data visualizations
-- 🎯 Problem-solving exercises with instant feedback
-
----
-
-## ⚖️ **LexRAG** - Legal Contract Intelligence Platform
-**Production-Grade RAG Architecture | Personal Project**
-
-Smart legal contract analysis using Retrieval-Augmented Generation.
-
-**Tech Stack:** ChromaDB | LangChain | Hybrid BM25 + Dense Retrieval | RAGAS
-
-**Key Features:**
-- 🔍 Intelligent contract analysis
-- 📋 Clause extraction & summarization
-- ⚠️ Risk identification
-- 💾 Full architecture & team division plan
-
----
-
 ## 🧩 Additional Featured Projects
 
 ### [Felicity Event Management Platform](https://github.com/rider9600/Event-management)
