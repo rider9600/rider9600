@@ -89,6 +89,35 @@ Smart legal contract analysis using Retrieval-Augmented Generation.
 
 ---
 
+## 🧩 Additional Featured Projects
+
+### [Felicity Event Management Platform](https://github.com/rider9600/Event-management)
+Full-stack event platform with participant, organizer, and admin roles, custom registrations, merchandise sales, analytics, and real-time forums.
+
+**Tech Stack:** React | Node.js | Express | MongoDB | Socket.io
+
+### [ORBIT.CyberGraph-Node](https://github.com/rider9600/orbit-cybergraph-portfolio)
+Public project overview and runnable synthetic examples for a Neo4j-backed analyst ActionCard workflow.
+
+**Tech Stack:** Python | FastAPI | Neo4j | Cypher | Docker Compose
+
+### [LangOS Distributed File System](https://github.com/rider9600/File-Distribution-System)
+C-based distributed document system with a name server, storage servers, concurrent editing, file permissions, and trie-based lookup.
+
+**Tech Stack:** C | POSIX | TCP | pthreads
+
+### [Hashira Market DBMS](https://github.com/naveen1232321/hashira-market-dbms)
+Python and MySQL trading-engine project featuring a normalized relational schema, analytical SQL, transactional procedures, and an interactive CLI.
+
+**Tech Stack:** MySQL | Python | SQL
+
+### [MediAgent](https://github.com/anonymousghost9999/mediagent)
+Doctor-in-the-loop hospital workflow and EHR system with AI-assisted intake, consultation extraction, and clinician-reviewed records.
+
+**Tech Stack:** React | FastAPI | Supabase | AI workflows
+
+---
+
 # 📊 GitHub Stats
 
 <p align="center">
